@@ -2,6 +2,14 @@
 
 A macOS desktop app for learning Spanish through timed captions. The prototype grew out of studying Spanish-language sermons: instead of reading a whole transcript at once, the learner can advance through small phrases, optionally listen at the matching point in the audio, and review new vocabulary later.
 
+## Screenshots
+
+Browser previews of the Study and Flashcards screens using an original sample lesson and example translations. No live services are connected in these previews.
+
+![Fluent Spanish lesson view with a highlighted word and its contextual translation](docs/screenshots/study-preview.png)
+
+![Fluent Spanish flashcard review with the answer revealed and difficulty buttons](docs/screenshots/flashcards-preview.png)
+
 ## Try it
 
 1. Set up macOS development prerequisites from the [Tauri guide](https://v2.tauri.app/start/prerequisites/), including Node.js, Rust, and the Xcode command-line tools.
