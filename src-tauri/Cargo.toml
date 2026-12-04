@@ -1,0 +1,28 @@
+[package]
+name = "fluent-spanish"
+version = "0.1.0"
+description = "Fluent Spanish — study through captioned Spanish media"
+authors = ["Gabbi Taylor"]
+edition = "2021"
+
+[lib]
+name = "fluent_spanish_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "fluent-spanish"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "5"
+glob = "0.3"

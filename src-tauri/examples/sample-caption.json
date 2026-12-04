@@ -1,0 +1,7 @@
+{
+  "events": [
+    {"tStartMs": 0, "segs": [{"utf8": "Después de la lluvia,"}, {"tOffsetMs": 550, "utf8": "salí a caminar."}]},
+    {"tStartMs": 2800, "segs": [{"utf8": "El aire estaba fresco"}, {"tOffsetMs": 750, "utf8": "y la calle estaba tranquila."}]},
+    {"tStartMs": 5900, "segs": [{"utf8": "Me detuve un momento"}, {"tOffsetMs": 700, "utf8": "para escuchar los pájaros."}]}
+  ]
+}
